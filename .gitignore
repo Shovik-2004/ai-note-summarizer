@@ -1,0 +1,12 @@
+venv/
+backend/.venv/
+backend/notes.db
+backend/.pytest_cache/
+backend/__pycache__/
+backend/app/**/__pycache__/
+backend/tests/**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.env
+backend/.env
+.DS_Store
